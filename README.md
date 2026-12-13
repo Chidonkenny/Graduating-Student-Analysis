@@ -42,7 +42,6 @@ To understand the make-up of the 2022/2023 graduating Computer Science class and
 | Key fields | State of Origin, Mode of Entry, Sex |
 | Session | 2022/2023 |
 
-See [`data/data_dictionary.md`](data/data_dictionary.md) for a full description of each column.
 
 ## Tools Used
 
@@ -65,7 +64,7 @@ All visuals update together when a slicer is applied.
 ## Key Insights
 
 1. **Male-dominated cohort:** about 87% male and 13% female (roughly 149 vs 22 students).
-2. **Strong local concentration:** Enugu State accounts for roughly two-thirds of the class (about 115 students). Imo, Abia and Anambra follow, and all other states contribute only a handful each.
+2. **Strong local concentration:** Enugu State accounts for roughly two-thirds of the class (with 140 students). Imo, Abia and Anambra follow, and all other states contribute only a handful each.
 3. **UTME is the main entry route:** the large majority were admitted through UTME, while Direct Entry and Re-deployment make up a small share.
 
 > Figures are read from the dashboard charts and are approximate. Use the slicers or the pivot tables for exact counts.
@@ -93,8 +92,6 @@ All visuals update together when a slicer is applied.
 3. Built pivot tables for state, gender and mode of entry.
 4. Created pivot charts and connected the slicers to all pivots.
 5. Designed the dashboard layout and theme.
-
-More detail is in [`docs/methodology.md`](docs/methodology.md).
 
 ## How to Use
 

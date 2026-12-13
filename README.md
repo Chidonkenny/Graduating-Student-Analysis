@@ -136,7 +136,7 @@ Data Analyst | Lagos, Nigeria
 
 - GitHub: [Chidonkenny](https://github.com/Chidonkenny)
 - LinkedIn: [Chimaobi Nnamani](https://www.linkedin.com/in/chimaobi-nnamani-353514280)
-- Email: _add your email here_
+- Email: _chimaobikenneth6@gmail.com_
 
 ---
 

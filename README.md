@@ -1,10 +1,11 @@
-## Graduating Student Analysis 2
+## Graduating Student Analysis
 
 ESUT Computer Science Graduating Students Dashboard (2022/2023)
 
-An interactive Excel dashboard analysing **171 graduating 400-level Computer Science students** at Enugu State University of Science and Technology (ESUT), 2022/2023 session.
+An interactive Excel dashboard analysing **171** graduating 400-level Computer Science students** at Enugu State University of Science and Technology (ESUT), 2022/2023 session.
 
-![Dashboard Preview](images/dashboard-preview.png)
+<img width="1546" height="819" alt="Student Dashboard" src="https://github.com/user-attachments/assets/447af591-1b68-492d-a38a-7d430ba74dba" />
+<img width="1576" height="845" alt="Student Information" src="https://github.com/user-attachments/assets/837dd46f-f9ed-4d6d-ab72-fd90294a8b7c" />
 
 ---
 
@@ -14,7 +15,7 @@ An interactive Excel dashboard analysing **171 graduating 400-level Computer Sci
 - [Dataset](#dataset)
 - [Tools Used](#tools-used)
 - [Dashboard Features](#dashboard-features)
-- [Key Insights](#key-insights)
+- [Insights](#insights)
 - [Recommendations](#recommendations)
 - [Methodology](#methodology)
 - [How to Use](#how-to-use)
@@ -89,6 +90,7 @@ All visuals update together when a slicer is applied.
 
 ## How to Use
 
+[Watch Here](https://github.com/user-attachments/assets/96dbf759-7c7a-48d2-97e5-6d5856db2d04)
 1. Download [`dashboard/ESUT_CS_Dashboard_2022_2023.xlsx`](dashboard/ESUT_CS_Dashboard_2022_2023.xlsx).
 2. Open it in Microsoft Excel (desktop version recommended) and enable editing/content if prompted.
 3. Go to the **DASHBOARD** sheet.

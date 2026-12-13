@@ -23,8 +23,6 @@ An interactive Excel dashboard analysing **171** graduating 400-level Computer S
 - [Data Privacy](#data-privacy)
 - [Author](#author)
 
----
-
 ## Objective
 
 To understand the make-up of the 2022/2023 graduating Computer Science class and answer questions such as:
@@ -42,7 +40,6 @@ To understand the make-up of the 2022/2023 graduating Computer Science class and
 | Records | 171 students |
 | Key fields | State of Origin, Mode of Entry, Sex |
 | Session | 2022/2023 |
-
 
 ## Tools Used
 

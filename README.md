@@ -120,7 +120,7 @@ esut-cs-graduating-students-dashboard/
 
 ## Data Privacy
 
-This project involves information about real students. All personal identifiers (names, matriculation numbers, phone numbers, emails) have been **removed**, and only anonymised or aggregated data is shared in this repository.
+This project involves information about real students. All personal identifiers (names, matriculation numbers, phone numbers, emails) is shared in this repository.
 
 ## Author
 
@@ -133,4 +133,4 @@ Data Analyst | Lagos, Nigeria
 
 ---
 
-If you found this project useful, consider giving it a star.
+👍💻

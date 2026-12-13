@@ -61,7 +61,7 @@ To understand the make-up of the 2022/2023 graduating Computer Science class and
 
 All visuals update together when a slicer is applied.
 
-## Key Insights
+## Insights
 
 1. **Male-dominated cohort:** about 87% male and 13% female (roughly 149 vs 22 students).
 2. **Strong local concentration:** Enugu State accounts for roughly two-thirds of the class (with 140 students). Imo, Abia and Anambra follow, and all other states contribute only a handful each.
@@ -78,12 +78,6 @@ All visuals update together when a slicer is applied.
 - Review why Direct Entry and Re-deployment numbers are low and how those routes are promoted.
 - Track admitted vs graduating numbers by gender and state to understand retention.
 
-**For the dashboard**
-
-- Sort the state chart from highest to lowest or group small states as "Others".
-- Add data labels to all charts.
-- Add more KPI cards (top state, % UTME, male-to-female ratio).
-- Add a year slicer to compare sessions.
 
 ## Methodology
 

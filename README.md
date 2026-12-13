@@ -79,7 +79,6 @@ All visuals update together when a slicer is applied.
 - Review why Direct Entry and Re-deployment numbers are low and how those routes are promoted.
 - Track admitted vs graduating numbers by gender and state to understand retention.
 
-
 ## Methodology
 
 1. Collected responses through an online form.

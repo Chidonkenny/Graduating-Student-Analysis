@@ -48,6 +48,17 @@ To understand the make-up of the 2022/2023 graduating Computer Science class and
 - **Pivot Tables and Pivot Charts**
 - **Slicers** (interactive filtering)
 
+## Functions
+``` Excel
+=FILTER(C22:N192,ISNUMBER(SEARCH(C17,F22:F192)),"Not Found")
+```
+Returns Student information
+
+``` Excel
+=SUBTOTAL(102,Table2[MATRICULATION NUMBER])
+```
+Counts the number of students controlled by the slicers
+
 ## Dashboard Features
 
 - **KPI:** total graduating students (171)

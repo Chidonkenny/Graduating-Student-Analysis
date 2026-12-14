@@ -2,7 +2,7 @@
 
 ESUT Computer Science Graduating Students Dashboard (2022/2023)
 
-An interactive Excel dashboard analysing **171** graduating 400-level Computer Science students** at Enugu State University of Science and Technology (ESUT), 2022/2023 session.
+An interactive Excel dashboard analysing **171** graduating 400-level **Computer Science students** at Enugu State University of Science and Technology (ESUT), 2022/2023 session.
 
 <img width="1546" height="819" alt="Student Dashboard" src="https://github.com/user-attachments/assets/447af591-1b68-492d-a38a-7d430ba74dba" />
 <img width="1576" height="845" alt="Student Information" src="https://github.com/user-attachments/assets/837dd46f-f9ed-4d6d-ab72-fd90294a8b7c" />

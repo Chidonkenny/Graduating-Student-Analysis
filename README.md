@@ -18,7 +18,6 @@ An interactive Excel dashboard analysing **171** graduating 400-level **Computer
 - [Insights](#insights)
 - [Recommendations](#recommendations)
 - [Methodology](#methodology)
-- [How to Use](#how-to-use)
 - [Repository Structure](#repository-structure)
 - [Data Privacy](#data-privacy)
 - [Author](#author)
@@ -94,14 +93,6 @@ All visuals update together when a slicer is applied.
 3. Built pivot tables for state, gender and mode of entry.
 4. Created pivot charts and connected the slicers to all pivots.
 5. Designed the dashboard layout and theme.
-
-## How to Use
-
-[Watch Here](https://github.com/user-attachments/assets/96dbf759-7c7a-48d2-97e5-6d5856db2d04)
-1. Download [`dashboard/ESUT_CS_Dashboard_2022_2023.xlsx`](dashboard/ESUT_CS_Dashboard_2022_2023.xlsx).
-2. Open it in Microsoft Excel (desktop version recommended) and enable editing/content if prompted.
-3. Go to the **DASHBOARD** sheet.
-4. Click any slicer button (State, Mode of Entry, Sex) to filter the charts. Click the clear-filter icon to reset.
 
 ## Repository Structure
 
